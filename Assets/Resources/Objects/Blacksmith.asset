@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1927519587424a6468fdefddb7163376, type: 3}
+  m_Name: Blacksmith
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectTemplate
+  objectType: "\u041A\u0443\u0437\u043D\u0438\u0446\u0430"
+  objectIcon: {fileID: 21300000, guid: a535970c5e5294e409e693b70394305b, type: 3}
+  objectPrefab: {fileID: 8766911616525187931, guid: 098e7884d7bcfdc47b2c694e83f3c41c, type: 3}
